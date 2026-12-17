@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "ip.cn",
         "fonts.gstatic.cn",
         "sglong.wechat.com",
@@ -12,7 +11,6 @@
         "sgminorshort.wechat.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "ip.sb",
         "ipwho.is",
         "db-ip.com",

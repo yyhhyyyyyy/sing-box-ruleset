@@ -2,14 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-        "api.smoot.apple.cn",
-        "gs-loc-cn.apple.com",
-        "appleintelligencefeedback.care.apple.com"
-      ],
+      "domain": ["api.smoot.apple.cn", "gs-loc-cn.apple.com", "appleintelligencefeedback.care.apple.com"],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "apple.com.cn",
         "cn.apple.com",
         "icloud.com.cn",

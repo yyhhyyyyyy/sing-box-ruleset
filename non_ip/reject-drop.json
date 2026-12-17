@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "api.segment.io",
         "aepxlg.adobe.com",
         "data.bilibili.com",
@@ -13,7 +12,6 @@
         "nom.telemetrydeck.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "null",
         "jpush.cn",
         "jpush.io",

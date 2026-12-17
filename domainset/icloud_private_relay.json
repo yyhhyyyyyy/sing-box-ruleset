@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "mask.icloud.com",
         "mask-h2.icloud.com",
         "mask.apple-dns.net",
@@ -11,7 +10,7 @@
         "mask-canary.icloud.com",
         "canary.mask.apple-dns.net"
       ],
-      "domain_suffix": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"]
+      "domain_suffix": []
     }
   ]
 }

@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "ghp.ci",
         "npm.im",
         "gimp.ca",
@@ -1441,7 +1440,6 @@
         "gamedownloads-rockstargames-com.akamaized.net"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "gcr.io",
         "k8s.io",
         "r2.dev",

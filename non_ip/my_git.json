@@ -2,15 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-        "github.com",
-        "github.dev",
-        "api.github.com",
-        "alive.github.com",
-        "android.googlesource.com"
-      ],
-      "domain_suffix": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe", "huggingface.co", "githubcopilot.com"]
+      "domain": ["github.com", "github.dev", "api.github.com", "alive.github.com", "android.googlesource.com"],
+      "domain_suffix": ["huggingface.co", "githubcopilot.com"]
     }
   ]
 }

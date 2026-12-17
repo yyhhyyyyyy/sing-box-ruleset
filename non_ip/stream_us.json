@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "tubi.tv",
         "vudu.com",
         "tubitv.com",
@@ -20,7 +19,6 @@
         "cbsplaylistserver.aws.syncbak.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "fox.com",
         "hulu.tv",
         "hulu.us",

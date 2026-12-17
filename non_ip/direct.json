@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "unifi",
         "pi.hole",
         "aterm.me",
@@ -24,7 +23,6 @@
         "setmeup.arubanetworks.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "lan",
         "m2m",
         "home",
@@ -183,14 +181,14 @@
       ],
       "domain_keyword": [
         "cnki.net",
-        "wanfangdata",
+        "deepdyve",
+        "els-cdn",
+        "elsevier",
         "pkulaw",
-        "westlawchina",
         "readcube",
         "sciencedirect",
-        "elsevier",
-        "deepdyve",
-        "els-cdn"
+        "wanfangdata",
+        "westlawchina"
       ]
     }
   ]

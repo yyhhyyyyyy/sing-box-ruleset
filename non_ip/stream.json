@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "tubi.tv",
         "vudu.com",
         "tubitv.com",
@@ -65,7 +64,6 @@
         "44wilhpljf.execute-api.ap-southeast-1.amazonaws.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "iq.com",
         "kfs.io",
         "my5.tv",
@@ -270,20 +268,20 @@
         "dca-ll-livedazn-dznlivejp.s.llnwi.net"
       ],
       "domain_keyword": [
-        "avoddashs",
-        "bbcfmt",
-        "uk-live",
-        "voddazn",
-        "jooxweb-api",
-        "nowtv100",
-        "rthklive",
-        "netflixdnstest",
-        "dualstack.apiproxy-",
-        "dualstack.ichnaea-web-",
-        "apiproxy-device-prod-nlb-",
         "-spotify-com",
         "-tiktokcdn-com",
-        "tvbanywhere"
+        "apiproxy-device-prod-nlb-",
+        "avoddashs",
+        "bbcfmt",
+        "dualstack.apiproxy-",
+        "dualstack.ichnaea-web-",
+        "jooxweb-api",
+        "netflixdnstest",
+        "nowtv100",
+        "rthklive",
+        "tvbanywhere",
+        "uk-live",
+        "voddazn"
       ]
     }
   ]

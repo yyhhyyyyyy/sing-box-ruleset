@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "javdb.com",
         "mhgui.com",
         "avbebe.com",
@@ -12,7 +11,7 @@
         "www.yymanhua.com",
         "www.manhuagui.com"
       ],
-      "domain_suffix": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe", "cdn.hinet.net"]
+      "domain_suffix": ["cdn.hinet.net"]
     }
   ]
 }

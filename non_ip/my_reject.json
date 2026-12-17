@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "ad.12306.cn",
         "push.12306.cn",
         "epay.10010.com",
@@ -19,7 +18,6 @@
         "locationhistoryplacedetails-pa.googleapis.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "pipi.cn",
         "ule.com",
         "adobe.io",
@@ -52,7 +50,7 @@
         "expenses-fe.meituan.com",
         "video-zb.cloudvideocdn.taobao.com"
       ],
-      "domain_keyword": ["bahoom", "-flv.meituan.net", "-live.meituan.net", "-fin.meituan.com"]
+      "domain_keyword": ["-fin.meituan.com", "-flv.meituan.net", "-live.meituan.net", "bahoom"]
     }
   ]
 }

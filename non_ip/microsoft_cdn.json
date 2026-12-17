@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "res.cdn.office.net",
         "res-1.cdn.office.net",
         "res-2.cdn.office.net",
@@ -11,7 +10,6 @@
         "statics.teams.cdn.office.net"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "sdx.microsoft.com",
         "b.c2r.ts.cdn.office.net",
         "ctldl.windowsupdate.com",

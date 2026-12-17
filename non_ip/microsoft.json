@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": ["7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"],
+      "domain": [],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "aka.ms",
         "gfx.ms",
         "sfx.ms",
@@ -86,7 +85,7 @@
         "powershellgallery.com",
         "yammerusercontent.com"
       ],
-      "domain_keyword": ["1drv", "microsoft", "hotmail"]
+      "domain_keyword": ["1drv", "hotmail", "microsoft"]
     }
   ]
 }

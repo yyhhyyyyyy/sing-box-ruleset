@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "dist.blizzard.com",
         "download.xbox.com",
         "xvcf1.xboxlive.com",
@@ -42,7 +41,6 @@
         "gamedownloads-rockstargames-com.akamaized.net"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "cdn.ea.com",
         "cdn.ubi.com",
         "dyn.riotcdn.net",

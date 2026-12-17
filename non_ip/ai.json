@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "claude.site",
         "ai.google.dev",
         "cloud.zed.dev",
@@ -26,7 +25,6 @@
         "daily-cloudcode-pa.sandbox.googleapis.com"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "g.ai",
         "x.ai",
         "ai.com",
@@ -65,7 +63,7 @@
         "generativelanguage.googleapis.com",
         "proactivebackend-pa.googleapis.com"
       ],
-      "domain_keyword": ["openai", "alkalimakersuite-pa.clients6.google.com"]
+      "domain_keyword": ["alkalimakersuite-pa.clients6.google.com", "openai"]
     }
   ]
 }
