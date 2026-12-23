@@ -18,7 +18,6 @@
         "comet.jianguoyun.com",
         "longcloud.weixin.com",
         "shortcloud.weixin.com",
-        "registry.npmmirror.com",
         "szilinklong.weixin.com",
         "szilinkshort.weixin.com",
         "mediastatic.tencent-cloud.com"
@@ -43,6 +42,7 @@
         "360buyimg.com",
         "bilivideo.com",
         "music.126.net",
+        "npmmirror.com",
         "shangri-la.com",
         "res.netease.com",
         "alipayobjects.com",
